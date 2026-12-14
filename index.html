@@ -1,36 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FC MT Eléctrico</title>
-
-    <link rel="icon" type="image/png" href="./fcv2.png">
-    <link rel="apple-touch-icon" href="./fcv2.png">
+    <title>MT Eléctrico - En mantenimiento</title>
 
     <style>
-        html, body {
+        * {
             margin: 0;
             padding: 0;
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
+            box-sizing: border-box;
         }
 
-        iframe {
+        body {
+            background: #061523;
+            min-height: 100dvh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
             width: 100%;
-            height: 100%;
-            border: none;
-            display: block;
+            max-height: 100dvh;
+            object-fit: contain;
         }
     </style>
 </head>
+
 <body>
-    <iframe
-        src="https://script.google.com/a/macros/fcapex7.com/s/AKfycbyApa9QlNl8kFsP1Spq_Krkp3FfzjaR4HKkard0i_Z9iHsFHCg8QekN0Z4grNPI4idPbQ/exec"
-        allowfullscreen
-        allow="camera; microphone; geolocation">
-    </iframe>
+    <img src="./mantenimiento.png"
+         alt="Estamos en mantenimiento">
 </body>
 </html>
